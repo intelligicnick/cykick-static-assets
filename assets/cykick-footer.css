@@ -1,0 +1,29 @@
+.elementor-246 .cykick-designed-by-wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: right;
+  padding: 14px 24px 0 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  box-sizing: border-box;
+}
+
+.elementor-246 .cykick-designed-by {
+  font-size: 9px;
+  line-height: 1.4;
+  margin: 0;
+  color: #9aa3af;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.elementor-246 .cykick-designed-by a {
+  color: #c8d0da;
+  text-decoration: none;
+}
+
+.elementor-246 .cykick-designed-by a:hover,
+.elementor-246 .cykick-designed-by a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}

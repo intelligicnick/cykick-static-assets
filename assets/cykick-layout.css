@@ -1,0 +1,25 @@
+/* Horizontal gutters aligned with common 1200px content grid */
+.elementor-element-d0185ba.elementor-section-boxed > .elementor-container,
+header.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(20px, 4vw, 40px);
+  padding-right: clamp(20px, 4vw, 40px);
+  box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+  .elementor-element-d0185ba.elementor-section-boxed > .elementor-container,
+  header.elementor-section.elementor-section-boxed > .elementor-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* Keep logo from hugging the gutter edge */
+header.elementor-section .elementor-widget-image img {
+  max-width: 100%;
+  height: auto;
+}
